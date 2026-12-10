@@ -39,12 +39,7 @@ The app compares words from the item name, tags, category and location. It looks
 - This is a front-end prototype. A real campus-wide service needs a backend/database, user authentication, image storage and a notification service.
 - Do not upload sensitive personal information or photos containing private details.
 
-## GitHub submission
-1. Create a new public GitHub repository, for example `campus-lost-found-matcher`.
-2. Extract this ZIP.
-3. Upload the four files inside the folder (not the ZIP itself) to the repository.
-4. Commit the changes.
-5. Copy the repository URL from your browser, for example `https://github.com/your-username/campus-lost-found-matcher`, and paste it into your submission form.
+
 
 ## Technologies
 HTML5 · CSS3 · Vanilla JavaScript · Browser localStorage
