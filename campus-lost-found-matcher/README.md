@@ -43,3 +43,6 @@ The app compares words from the item name, tags, category and location. It looks
 
 ## Technologies
 HTML5 · CSS3 · Vanilla JavaScript · Browser localStorage
+
+to open:
+http://localhost:5500?utm_source=chatgpt.com
